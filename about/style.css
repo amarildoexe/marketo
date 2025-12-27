@@ -287,8 +287,13 @@ html, body {
 
 
 
-
-
+/* this is just a horizontal line hided on desktop */
+.mobile-only {
+  display: none;    
+  border: 0;
+  border-top: 0.2px solid #00ffa655;
+  margin: 25px 0;
+}
 
 
 
@@ -325,8 +330,169 @@ html, body {
         font-size: smaller;
     }
 
+        /* ////// Hero section /////////////////////////////////////////// */
+
+    .mobile-only {
+        display: block;
+    }    
+
+    .aboutSection{
+        display: flex;
+        flex-direction: column;
+        padding: 5px 15px;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .secondSection{
+        display: flex;
+        flex-direction: column;
+        padding: 5px 15px;
+    }
+
+    .thirdSection{
+        display: flex;
+        flex-direction: column;
+        padding: 5px 15px;
+    }
+
+    .fourthSection{
+        display: flex;
+        flex-direction: column;
+        padding: 5px 15px;
+    }
+
+    .fifthSection{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 5px 15px;
+    }
+
+
+    .lastP {
+        text-align: center !important;
+    }
+
+
+    .aboutContent {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .secondContent {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .thirdContent {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .fourthContent {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .fifthContent {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .aboutTitle h1{
+        text-align: left !important;
+        font-size: 4rem;
+        font-family: system-ui;
+        background: -webkit-linear-gradient(#e0bbe6, #ba68c8 );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .secondTitle h1{  /*    title RIGHT    */
+        display: flex;
+        flex: 2;
+        font-size: 3rem;
+        font-family: system-ui;
+        background: -webkit-linear-gradient(#ba68c8, #82498c );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin: 0 0px;
+    }
+
+    .thirdTitle h1{  /*      TITLE LEFT    */
+        display: flex;
+        flex: 2;
+        font-size: 3rem;
+        font-family: system-ui;
+        background: -webkit-linear-gradient(#def7e5, #588865);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin: 0px 0px;
+    }
+
+    .fourthTitle h1{  /*    title RIGHT    */
+        display: flex;
+        flex: 2;
+        font-size: 3rem;
+        font-family: system-ui;
+        background: -webkit-linear-gradient(#ffc6be, #ff725e );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin: 0px 0px;
+    }
+
+    .fifthTitle h1{  
+        display: flex;
+        flex: 2;
+        font-size: 3rem;
+        font-family: system-ui;
+        background: -webkit-linear-gradient(#def7e5, #588865 );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+
+
+    .pContent p{
+        color: rgb(215, 215, 215);
+        font-family: system-ui;
+        font-size: 1.5rem;
+        text-align: justify;
+        margin: 10px 0px;
+    }
+
+    .pImg img{
+        height: 150px;
+        width: 150px;
+        margin: 10px 0px;
+    }
+
+        
+
+
+
 
 }
+
+
+
+
+
+
 
 @media(max-width: 800px){
     .hideOnMobile{
